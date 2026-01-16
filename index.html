@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pogoda</title>
+    <style>
+        body {
+            font-family: Georgia;
+            text-align: center;
+        }
+        header {
+            background-color: #388e3c;
+            color: white;
+            height: 100px;
+        }
+        #left {
+            float: left;
+            width: 20%;
+        }
+        #right {
+            float: left;
+            width: 80%;
+        }
+        #lewa, #prawa {
+            background-color: #dce775;
+            width: 50%;
+            height: 600px;
+            float: left;
+        }
+        footer {
+            background-color: #388e3c;
+            color: white;
+        }
+        table {
+            width: 80%;
+            padding: auto;
+            border: #388e3c 2px dashed;
+        }
+        #table img {
+            height: 70px;
+        }
+        a {
+            margin: 20px;
+            font-size: 200%;
+            font-style: italic;
+            color: #388e3c
+        }
+        a:hover {
+            background-color: #388e3c;
+            color: white;
+        }
+        p {
+            margin: 0;
+        }
+    </style>
+</head>
+<body>
+    <section>
+        <header id="left">
+            <img src="slonce.png"   alt="Słonecznie">
+        </header>
+        <header id="right">
+            <h2>Pogoda w Europie</h2>
+    </section>
+    <main>
+        <section id="lewa">
+            <h2>Temperatury w lipcu</h2>
+                <table>
+                    <tr>
+                        <th>Miasto</th>
+                        <th>Kraj</th>
+                        <th>Temperatura</th>
+                        <th>Pogoda</th>
+                    </tr>
+                    <tr>
+                        <td>Warszawa</td>
+                        <td>Polska</td>
+                        <td>25°C</td>
+                        <td><img src="slonce.png" alt="Słonecznie"></td>
+                    </tr>
+                    <tr>
+                        <td>Ostrawa</td>
+                        <td>Czechy</td>
+                        <td>30°C</td>
+                        <td><img src="slonce.png" alt="Słonecznie"></td>
+                    </tr>
+                    <tr>
+                        <td>Gdańsk</td>
+                        <td>Polska</td>
+                        <td>33°C</td>
+                        <td><img src="slonce.png" alt="Słonecznie"></td>
+                    </tr>
+                    <tr>
+                        <td>Brno</td>
+                        <td>Czechy</td>
+                        <td>21°C</td>
+                        <td><img src="slonce.png" alt="Słonecznie"></td>
+                    </tr>
+                    <tr>
+                        <td>Praga</td>
+                        <td>Czechy</td>
+                        <td>32°C</td>
+                        <td><img src="slonce.png" alt="Słonecznie"></td>
+                    </tr>
+                    <tr>
+                        <td>Hamburg</td>
+                        <td>Niemcy</td>
+                        <td>35°C</td>
+                        <td><img src="slonce.png" alt="Słonecznie"></td>
+                </table>
+        </section>
+        <section id="prawa">
+            <h2>Średnie temperatury w roku</h2>
+            <a href="index.php">Styczeń</a>
+            <a href="luty.php">Luty</a>
+            <a href="marzec.php">Marzec</a>
+            <a href="kwiecien.php">Kwiecień</a>
+            <a href="maj.php">Maj</a>
+            <a href="czerwiec.php">Czerwiec</a>
+            <a href="lipiec.php">Lipiec</a>
+            <a href="sierpien.php">Sierpień</a>
+            <a href="wrzesien.php">Wrzesień</a>
+            <a href="pazdziernik.php">Październik</a>
+            <a href="listopad.php">Listopad</a>
+            <a href="grudzien.php">Grudzień</a>
+        </section>
+    </main>
+    <footer>
+        <p>Stronę wykonał: Mikita Chyzheuski</p>
+    </footer>
+</body>
+</html>
